@@ -56,7 +56,7 @@ trait CategoriesTrait
             ->description($langs->trans("CatCusList"))
             ->microData("http://schema.org/Organization", "category")
             ->addChoices(CategoryManager::getAllCategoriesChoices(self::$customerType))
-            ->setPreferNone()
+            ->setPreferRead()
             ->isNotTested()
         ;
         //====================================================================//
@@ -67,7 +67,7 @@ trait CategoriesTrait
             ->description($langs->trans("CatSupList"))
             ->microData("http://schema.org/Organization", "supplierCategory")
             ->addChoices(CategoryManager::getAllCategoriesChoices(self::$supplierType))
-            ->setPreferNone()
+            ->setPreferRead()
             ->isNotTested()
         ;
     }
