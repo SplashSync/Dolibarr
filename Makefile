@@ -38,6 +38,18 @@ test: 		## Execute Functional Test in All Containers
 	$(MAKE) all-checked COMMAND="php splash/vendor/bin/phpunit --testdox"
 
 
+################################################################################
+# Connector used as Reference to Build Manifests
+MANIFEST_WS ?= ThisIsDol24Key
+
+.PHONY: 	manifest
+manifest: 	## Build Splash Manifests (splash.yml, splash.json) & OpenAPI Definition (swagger.json)
+	docker compose exec -w /app toolkit php bin/console splash:server:manifest --ws=$(MANIFEST_WS)
+	docker compose exec -w /app toolkit php bin/console splash:server:swagger --ws=$(MANIFEST_WS)
+	docker compose cp toolkit:/app/splash.yml splash.yml
+	docker compose cp toolkit:/app/splash.json splash.json
+	docker compose cp toolkit:/app/swagger.json swagger.json
+
 .PHONY: 	module
 module: 	## Build Slash Module
 	php splash/vendor/bin/grumphp run --tasks=build-module
