@@ -26,6 +26,12 @@
         },
         "allow-plugins": {
             "phpro/grumphp": true
+        },
+        "audit": {
+            "ignore": {
+                "phpro/grumphp":                "Dev only, fixed versions require a newer PHP",
+                "laravel/serializable-closure": "Dev only, required by GrumPHP"
+            }
         }
     },
     
