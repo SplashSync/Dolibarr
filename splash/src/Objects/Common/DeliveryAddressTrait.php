@@ -72,6 +72,24 @@ trait DeliveryAddressTrait
             ->isReadOnly()
         ;
         //====================================================================//
+        // Contact Firstname
+        $this->fieldsFactory()->create(SPL_T_VARCHAR)
+            ->identifier("firstname")
+            ->name($langs->trans("Firstname"))
+            ->microData("http://schema.org/Person", "familyName")
+            ->group($groupName)
+            ->isReadOnly()
+        ;
+        //====================================================================//
+        // Contact Firstname
+        $this->fieldsFactory()->create(SPL_T_VARCHAR)
+            ->identifier("lastname")
+            ->name($langs->trans("Lastname"))
+            ->microData("http://schema.org/Person", "givenName")
+            ->group($groupName)
+            ->isReadOnly()
+        ;
+        //====================================================================//
         // Phone
         $this->fieldsFactory()->create(SPL_T_PHONE)
             ->identifier("phone")
@@ -262,6 +280,8 @@ trait DeliveryAddressTrait
         switch ($fieldName) {
             //====================================================================//
             // Direct Readings
+            case 'firstname':
+            case 'lastname':
             case 'zip':
             case 'town':
             case 'state':

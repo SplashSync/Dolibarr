@@ -2782,6 +2782,26 @@
                         "x-schema-org-itemtype": "http://schema.org/PostalAddress",
                         "x-schema-org-itemprop": "alternateName"
                     },
+                    "firstname": {
+                        "type": "string",
+                        "title": "Pr&eacute;nom",
+                        "description": "Pr&eacute;nom\n\n- **Microdata:** `http://schema.org/Person` \u2192 `familyName`",
+                        "x-splash-type": "varchar",
+                        "format": "varchar",
+                        "readOnly": true,
+                        "x-schema-org-itemtype": "http://schema.org/Person",
+                        "x-schema-org-itemprop": "familyName"
+                    },
+                    "lastname": {
+                        "type": "string",
+                        "title": "Nom",
+                        "description": "Nom\n\n- **Microdata:** `http://schema.org/Person` \u2192 `givenName`",
+                        "x-splash-type": "varchar",
+                        "format": "varchar",
+                        "readOnly": true,
+                        "x-schema-org-itemtype": "http://schema.org/Person",
+                        "x-schema-org-itemprop": "givenName"
+                    },
                     "phone": {
                         "type": "string",
                         "format": "phone",
