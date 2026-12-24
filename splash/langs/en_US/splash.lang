@@ -56,6 +56,8 @@ SPL_OtherLangs      =   Other Languages used by the module
 SPL_DfUser          =   User to use for all remote operations
 SPL_DfPayMethod     =   Default payment method used by the module (if not specified)
 SPL_DfPayCondition  =   Default payment condition used by the module (if not specified)
+SPL_DfInputReason   =   Default origin of orders & invoices (if not specified)
+SPL_DfInputReason_T =   Set on orders & invoices created by the module without origin, and given to other applications when a document has no origin. Invoices: Dolibarr V22 or later.
 
 ################################################################################
 # Admin Page Index - ThirdParty & Contacts

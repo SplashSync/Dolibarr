@@ -62,6 +62,7 @@ class Order extends AbstractObject
     use Common\PaymentTermTrait;
     use Common\ShippingMethodTrait;
     use Common\BankAccountTrait;
+    use Common\InputReasonTrait;
 
     // Dolibarr Orders Traits
     use Order\ObjectsListTrait;

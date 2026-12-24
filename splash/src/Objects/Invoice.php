@@ -58,6 +58,7 @@ class Invoice extends AbstractObject
     use Common\PaymentMethodTrait;
     use Common\PaymentTermTrait;
     use Common\BankAccountTrait;
+    use Common\InputReasonTrait;
 
     // Dolibarr Invoices Traits
     use Invoice\ObjectsListTrait;
