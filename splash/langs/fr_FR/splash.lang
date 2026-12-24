@@ -56,6 +56,8 @@ SPL_OtherLangs      =   Autres Langues utilisées par le module
 SPL_DfUser          =   Utilisateur utilisée par le module lors des opération réalisée à distance
 SPL_DfPayMethod     =   Mode de paiement par défaut utilisée par le module (si non spécifiée)
 SPL_DfPayCondition  =   Condition de paiement par défaut utilisée par le module (si non spécifiée)
+SPL_DfInputReason   =   Origine par défaut des commandes et factures (si non spécifiée)
+SPL_DfInputReason_T =   Appliquée aux commandes et factures créées par le module sans origine, et transmise aux autres applications quand un document n'a pas d'origine. Factures : Dolibarr V22 ou supérieur.
 
 ################################################################################
 # Admin Page Index - ThirdParty & Contacts

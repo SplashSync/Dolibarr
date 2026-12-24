@@ -3,7 +3,7 @@
     "info": {
         "title": "Splash Php Client Module 2.3.0",
         "description": "Splash Open-Source & Universal Synchronisation WebService.",
-        "version": "2.24.3",
+        "version": "2.24.4",
         "x-splash-server": {
             "shortdesc": "Splash Php Client Module 2.3.0",
             "longdesc": "Splash Open-Source & Universal Synchronisation WebService.",
@@ -12,7 +12,7 @@
             "servertype": "Dolibarr ERP",
             "serverurl": "http://v24.dolibarr.local",
             "moduleauthor": "Splash Official <www.splashsync.com>",
-            "moduleversion": "2.24.3"
+            "moduleversion": "2.24.4"
         }
     },
     "tags": [
@@ -2943,6 +2943,38 @@
                         "x-schema-org-itemtype": "http://schema.org/Invoice",
                         "x-schema-org-itemprop": "paymentMethodId"
                     },
+                    "demand_reason_id": {
+                        "type": "string",
+                        "title": "Origine (Code)",
+                        "description": "Origin code. The name of an origin is also accepted.\n\n- **Prefer Read** \u2014 field should only be read & exported to other servers\n- **Microdata:** `https://schema.org/SalesChannel` \u2192 `identifier`",
+                        "x-splash-type": "varchar",
+                        "format": "varchar",
+                        "x-schema-org-itemtype": "https://schema.org/SalesChannel",
+                        "x-schema-org-itemprop": "identifier",
+                        "enum": [
+                            "SRC_INTE",
+                            "SRC_CAMP_MAIL",
+                            "SRC_CAMP_PHO",
+                            "SRC_COMM",
+                            "SRC_SHOP",
+                            "SRC_CAMP_EMAIL",
+                            "SRC_WOM",
+                            "SRC_PARTNER",
+                            "SRC_EMPLOYEE",
+                            "SRC_SPONSORING",
+                            "SRC_CUSTOMER"
+                        ]
+                    },
+                    "demand_reason_name": {
+                        "type": "string",
+                        "title": "Origine",
+                        "description": "Origine\n\n- **Microdata:** `https://schema.org/SalesChannel` \u2192 `name`",
+                        "x-splash-type": "varchar",
+                        "format": "varchar",
+                        "readOnly": true,
+                        "x-schema-org-itemtype": "https://schema.org/SalesChannel",
+                        "x-schema-org-itemprop": "name"
+                    },
                     "date": {
                         "type": "string",
                         "format": "date",
@@ -3578,6 +3610,38 @@
                         "format": "varchar",
                         "x-schema-org-itemtype": "http://schema.org/Invoice",
                         "x-schema-org-itemprop": "paymentMethodId"
+                    },
+                    "demand_reason_id": {
+                        "type": "string",
+                        "title": "Origine (Code)",
+                        "description": "Origin code. The name of an origin is also accepted.\n\n- **Prefer Read** \u2014 field should only be read & exported to other servers\n- **Microdata:** `https://schema.org/SalesChannel` \u2192 `identifier`",
+                        "x-splash-type": "varchar",
+                        "format": "varchar",
+                        "x-schema-org-itemtype": "https://schema.org/SalesChannel",
+                        "x-schema-org-itemprop": "identifier",
+                        "enum": [
+                            "SRC_INTE",
+                            "SRC_CAMP_MAIL",
+                            "SRC_CAMP_PHO",
+                            "SRC_COMM",
+                            "SRC_SHOP",
+                            "SRC_CAMP_EMAIL",
+                            "SRC_WOM",
+                            "SRC_PARTNER",
+                            "SRC_EMPLOYEE",
+                            "SRC_SPONSORING",
+                            "SRC_CUSTOMER"
+                        ]
+                    },
+                    "demand_reason_name": {
+                        "type": "string",
+                        "title": "Origine",
+                        "description": "Origine\n\n- **Microdata:** `https://schema.org/SalesChannel` \u2192 `name`",
+                        "x-splash-type": "varchar",
+                        "format": "varchar",
+                        "readOnly": true,
+                        "x-schema-org-itemtype": "https://schema.org/SalesChannel",
+                        "x-schema-org-itemprop": "name"
                     },
                     "date": {
                         "type": "string",

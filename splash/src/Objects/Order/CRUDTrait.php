@@ -108,6 +108,9 @@ trait CRUDTrait
         if ($defaultPayTerm = PaymentTerms::getDefaultId()) {
             $this->setSimple("cond_reglement_id", $defaultPayTerm);
         }
+        //====================================================================//
+        // Pre-Setup Default Origin
+        $this->setDefaultInputReason();
 
         //====================================================================//
         // Create Object In Database

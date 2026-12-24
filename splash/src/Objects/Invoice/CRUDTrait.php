@@ -113,12 +113,13 @@ trait CRUDTrait
         $this->setInvoiceStatus(Facture::STATUS_DRAFT);
         $this->object->paye = 0;
         //====================================================================//
-        // Pre-Setup Default Payment Term (Invoices only, not Credit Notes)
+        // Pre-Setup Default Payment Term & Origin (Invoices only, not Credit Notes)
         if (!$this instanceof CreditNote) {
             $defaultPayTerm = PaymentTerms::getDefaultId();
             if ($defaultPayTerm) {
                 $this->setSimple("cond_reglement_id", $defaultPayTerm);
             }
+            $this->setDefaultInputReason();
         }
         //====================================================================//
         // If Credit Note => Setup Type

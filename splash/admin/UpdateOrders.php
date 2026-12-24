@@ -14,6 +14,7 @@
  */
 
 use Splash\Local\Services\AddressLinesManager;
+use Splash\Local\Services\InputReasons;
 
 global $db, $action, $conf, $langs, $error, $form;
 
@@ -94,6 +95,17 @@ if ('UpdateOrder' == $action) {
     if (is_scalar($dfPayTerm)) {
         $key = "SPLASH_DEFAULT_PAYMENT_TERM";
         if (dolibarr_set_const($db, $key, (string) $dfPayTerm, 'chaine', 0, '', $conf->entity) <= 0) {
+            $errors++;
+        }
+    }
+
+    //====================================================================//
+    // Update Default Origin ID
+    /** @var null|array|string $dfReason */
+    $dfReason = GETPOST('input_reason', 'int');
+    if (is_scalar($dfReason)) {
+        $key = InputReasons::DEFAULT_REASON;
+        if (dolibarr_set_const($db, $key, (string) $dfReason, 'chaine', 0, '', $conf->entity) <= 0) {
             $errors++;
         }
     }

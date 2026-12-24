@@ -58,6 +58,8 @@ SPL_DfStock         =   Magazijn gebruikt voor voorraadtransacties (als er geen 
 SPL_ProductStock    =   Standaardmagazijn voor productinstellingen (indien lege waarde of niet opgegeven)
 SPL_DfPayMethod     =   Standaard betalingsmethode gebruikt door de module (indien niet gespecificeerd)
 SPL_DfPayCondition  =   Standaard betalingsvoorwaarde gebruikt door de module (indien niet gespecificeerd)
+SPL_DfInputReason   =   Standaard herkomst van bestellingen en facturen (indien niet gespecificeerd)
+SPL_DfInputReason_T =   Toegepast op bestellingen en facturen die de module zonder herkomst aanmaakt, en doorgegeven aan andere applicaties wanneer een document geen herkomst heeft. Facturen: Dolibarr V22 of hoger.
 SPL_DfMultiPrice    =   Standaardprijs gebruikt door de module (MultiPrices-modus is ingeschakeld)
 
 ################################################################################

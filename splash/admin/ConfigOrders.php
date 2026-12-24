@@ -16,6 +16,7 @@
 use Splash\Core\SplashCore as Splash;
 use Splash\Local\Local;
 use Splash\Local\Services\AddressLinesManager;
+use Splash\Local\Services\InputReasons;
 
 global $db, $action, $conf, $langs, $error, $form;
 
@@ -46,6 +47,18 @@ echo '  <tr class="impair">';
 echo '      <td>'.$langs->trans("SPL_DfPayCondition").'</td>';
 echo '      <td>';
 $form->select_conditions_paiements($conf->global->SPLASH_DEFAULT_PAYMENT_TERM, 'payment_term', -1, 1);
+echo '      </td>';
+echo '  </tr>';
+
+//====================================================================//
+// Default Origin Parameter
+echo '  <tr class="pair">';
+echo '      <td>'.$form->textwithpicto(
+    $langs->trans("SPL_DfInputReason"),
+    $langs->trans("SPL_DfInputReason_T")
+).'</td>';
+echo '      <td>';
+$form->selectInputReason(Local::getParameter(InputReasons::DEFAULT_REASON, ''), 'input_reason', '', 1);
 echo '      </td>';
 echo '  </tr>';
 
